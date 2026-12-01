@@ -1,8 +1,3 @@
-# Supplementary material
-
-*Original-Scale Prediction and Weak Identification in Shifted Box–Cox Regression*
-
-The proofs and numerical settings are in [Online_Appendix.pdf](Online_Appendix.pdf).
 
 ## Reproduce the paper
 
